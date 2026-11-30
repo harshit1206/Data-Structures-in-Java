@@ -13,6 +13,7 @@ My DSA learning journey and solutions in Java.
 | 121 | Best Time to Buy and Sell Stock | 🟢 Easy | [121.md](Arrays/121.md) |
 | 122 | Best Time to Buy and Sell Stock II | 🟡 Medium | [122.md](Arrays/122.md) |
 | 136 | Single Number | 🟢 Easy | [136.md](Arrays/136.md) |
+| 167 | Two Sum II - Input Array Is Sorted | 🟡 Medium | [167.md](Arrays/167.md) |
 | 189 | Rotate Array | 🟡 Medium | [189.md](Arrays/189.md) |
 | 217 | Contains Duplicate | 🟢 Easy | [217.md](Arrays/217.md) |
 | 283 | Move Zeroes | 🟢 Easy | [283.md](Arrays/283.md) |
