@@ -10,6 +10,7 @@ My DSA learning journey and solutions in Java.
 | 26 | Remove Duplicates from Sorted Array | 🟢 Easy | [26.md](Arrays/26.md) |
 | 48 | Rotate Image | 🟡 Medium | [48.md](Arrays/48.md) |
 | 66 | Plus One | 🟢 Easy | [66.md](Arrays/66.md) |
+| 80 | Remove Duplicates from Sorted Array II | 🟡 Medium | [80.md](Arrays/80.md) |
 | 121 | Best Time to Buy and Sell Stock | 🟢 Easy | [121.md](Arrays/121.md) |
 | 122 | Best Time to Buy and Sell Stock II | 🟡 Medium | [122.md](Arrays/122.md) |
 | 136 | Single Number | 🟢 Easy | [136.md](Arrays/136.md) |
