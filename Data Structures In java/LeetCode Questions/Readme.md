@@ -7,6 +7,7 @@ My DSA learning journey and solutions in Java.
 
 | Question No. | Problem | Difficulty | Notes |
 |---:|---|---|---|
+| 15 | 3Sum | 🟡 Medium | [15.md](Arrays/15.md) |
 | 26 | Remove Duplicates from Sorted Array | 🟢 Easy | [26.md](Arrays/26.md) |
 | 48 | Rotate Image | 🟡 Medium | [48.md](Arrays/48.md) |
 | 66 | Plus One | 🟢 Easy | [66.md](Arrays/66.md) |
