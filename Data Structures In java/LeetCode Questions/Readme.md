@@ -13,6 +13,7 @@ My DSA learning journey and solutions in Java.
 | 27 | Remove Element | 🟢 Easy | [27.md](Data Structures In java/LeetCode Questions/Arrays/27.md) |
 | 48 | Rotate Image | 🟡 Medium | [48.md](Arrays/48.md) |
 | 66 | Plus One | 🟢 Easy | [66.md](Arrays/66.md) |
+| 75 | Sort Colors | 🟡 Medium | [75.md](Data Structures In java/LeetCode Questions/Arrays/75.md) |
 | 80 | Remove Duplicates from Sorted Array II | 🟡 Medium | [80.md](Arrays/80.md) |
 | 121 | Best Time to Buy and Sell Stock | 🟢 Easy | [121.md](Arrays/121.md) |
 | 122 | Best Time to Buy and Sell Stock II | 🟡 Medium | [122.md](Arrays/122.md) |
