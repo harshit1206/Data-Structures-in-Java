@@ -583,3 +583,11 @@ These are average-case complexities.
 2. Find the first non-repeating character in a string.
 3. Check whether two strings are anagrams.
 4. Find duplicate elements using a frequency map.
+
+
+
+## Sorting Algorithms
+
+| Algorithm | Theory | Code |
+|---|---|---|
+| Bubble Sort | [BubbleSort.md](Concepts/BubbleSort.md) | [BubbleSort.class](BubbleSort.class) |
