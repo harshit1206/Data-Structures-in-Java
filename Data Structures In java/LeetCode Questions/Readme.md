@@ -9,6 +9,7 @@ My DSA learning journey and solutions in Java.
 |---:|---|---|---|
 | 15 | 3Sum | 🟡 Medium | [15.md](Arrays/15.md) |
 | 16 | 3Sum Closest | 🟡 Medium | [16.md](Data Structures In java/LeetCode Questions/Arrays/16.md) |
+| 18 | 4Sum | 🟡 Medium | [18.md](Data Structures In java/LeetCode Questions/Arrays/18.md) |
 | 26 | Remove Duplicates from Sorted Array | 🟢 Easy | [26.md](Arrays/26.md) |
 | 27 | Remove Element | 🟢 Easy | [27.md](Data Structures In java/LeetCode Questions/Arrays/27.md) |
 | 48 | Rotate Image | 🟡 Medium | [48.md](Arrays/48.md) |
