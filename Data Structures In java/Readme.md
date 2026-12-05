@@ -21,5 +21,5 @@ My journey of learning Java, Data Structures and Algorithms through concepts and
 
 ## 💻 LeetCode Questions
 
-[Click here to explore my LeetCode solutions](Data%20Structures%20In%20java/LeetCode%20Questions/Arrays/)
+[Click here to explore my LeetCode solutions](/LeetCode%20Questions/Readme.md)
 
