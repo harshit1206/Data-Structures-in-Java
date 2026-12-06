@@ -100,5 +100,3 @@ public class InsertionSort {
 - It performs well on small or nearly sorted arrays.
 - It shifts elements instead of repeatedly swapping them.
 - It is generally more efficient than Bubble Sort and Selection Sort for small, nearly sorted inputs.
-
-[Back to Main README](../README.md)
