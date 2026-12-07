@@ -27,6 +27,7 @@ My DSA learning journey and solutions in Java.
 | 287 | Find the Duplicate Number | 🟡 Medium | [287.md](287.md) |
 | 349 | Intersection of Two Arrays | 🟢 Easy | [349.md](Arrays/349.md) |
 | 350 | Intersection of Two Arrays II | 🟢 Easy | [350.md](Arrays/350.md) |
+| 442 | Find All Duplicates in an Array | 🟡 Medium | [442.md](442.md) |
 | 448 | Find All Numbers Disappeared in an Array | 🟢 Easy | [448.md](448.md) |
 | 485 | Max Consecutive Ones | 🟢 Easy | [485.md](Arrays/485.md) |
 | 581 | Shortest Unsorted Continuous Subarray | 🟡 Medium | [581.md](Data Structures In java/LeetCode Questions/Arrays/581.md) |
