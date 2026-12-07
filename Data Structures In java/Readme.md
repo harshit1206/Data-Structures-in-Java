@@ -19,6 +19,7 @@ My journey of learning Java, Data Structures and Algorithms through concepts and
 | Bubble Sort | [Click Me](Concepts/BubbleSort.md) |
 | Selection Sort | [Click Me](Concepts/SelectionSort.md) |
 | Insertion Sort | [Click Me](Concepts/InsertionSort.md) |
+| Cycle Sort | [Click Me](Concepts/CycleSort.md) |
 
 ## 💻 LeetCode Questions
 
