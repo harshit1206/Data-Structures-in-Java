@@ -22,6 +22,7 @@ My DSA learning journey and solutions in Java.
 | 167 | Two Sum II - Input Array Is Sorted | 🟡 Medium | [167.md](Arrays/167.md) |
 | 189 | Rotate Array | 🟡 Medium | [189.md](Arrays/189.md) |
 | 217 | Contains Duplicate | 🟢 Easy | [217.md](Arrays/217.md) |
+| 268 | Missing Number | 🟢 Easy | [268.md](268.md) |
 | 283 | Move Zeroes | 🟢 Easy | [283.md](Arrays/283.md) |
 | 349 | Intersection of Two Arrays | 🟢 Easy | [349.md](Arrays/349.md) |
 | 350 | Intersection of Two Arrays II | 🟢 Easy | [350.md](Arrays/350.md) |
