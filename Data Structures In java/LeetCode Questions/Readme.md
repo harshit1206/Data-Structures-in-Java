@@ -26,6 +26,7 @@ My DSA learning journey and solutions in Java.
 | 283 | Move Zeroes | 🟢 Easy | [283.md](Arrays/283.md) |
 | 349 | Intersection of Two Arrays | 🟢 Easy | [349.md](Arrays/349.md) |
 | 350 | Intersection of Two Arrays II | 🟢 Easy | [350.md](Arrays/350.md) |
+| 448 | Find All Numbers Disappeared in an Array | 🟢 Easy | [448.md](448.md) |
 | 485 | Max Consecutive Ones | 🟢 Easy | [485.md](Arrays/485.md) |
 | 581 | Shortest Unsorted Continuous Subarray | 🟡 Medium | [581.md](Data Structures In java/LeetCode Questions/Arrays/581.md) |
 | 977 | Squares of a Sorted Array | 🟢 Easy | [977.md](Arrays/977.md) |
