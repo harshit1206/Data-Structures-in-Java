@@ -16,6 +16,7 @@ My DSA learning journey and solutions in Java.
 | 66 | Plus One | 🟢 Easy | [66.md](Arrays/66.md) |
 | 75 | Sort Colors | 🟡 Medium | [75.md](Arrays/75.md) |
 | 80 | Remove Duplicates from Sorted Array II | 🟡 Medium | [80.md](Arrays/80.md) |
+| 88 | Merge Sorted Array | 🟢 Easy | [88.md](Arrays/88.md) |
 | 121 | Best Time to Buy and Sell Stock | 🟢 Easy | [121.md](Arrays/121.md) |
 | 122 | Best Time to Buy and Sell Stock II | 🟡 Medium | [122.md](Arrays/122.md) |
 | 136 | Single Number | 🟢 Easy | [136.md](Arrays/136.md) |
