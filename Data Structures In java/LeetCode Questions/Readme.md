@@ -6,6 +6,7 @@ My DSA learning journey and solutions in Java.
 
 | Question No. | Problem | Difficulty | Notes |
 |---:|---|---|---|
+| 11 | Container With Most Water | 🟡 Medium | [11.md](Arrays/11.md) |
 | 15 | 3Sum | 🟡 Medium | [15.md](Arrays/15.md) |
 | 16 | 3Sum Closest | 🟡 Medium | [16.md](Arrays/16.md) |
 | 18 | 4Sum | 🟡 Medium | [18.md](Arrays/18.md) |
