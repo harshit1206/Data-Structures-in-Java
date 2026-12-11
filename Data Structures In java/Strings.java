@@ -2,7 +2,11 @@ import java.util.*;
 public class Strings {
     public static void main(String[] args) {
         //String Declaration
-        String name = "Harshit";
+        String name = new String("Harshit");
+        String naam = new String("Harshit");
+
+        //==
+        System.out.println(name.equals(naam));
         System.out.println(name);
         //User input
 //            Scanner sc = new Scanner(System.in);
@@ -15,7 +19,7 @@ public class Strings {
 
             //charAt
         for(int i = 0;i<fullName.length();i++){
-            System.out.println(fullName.charAt(i));
+            System.out.print(fullName.charAt(i));
         }
     }
 }
