@@ -40,6 +40,6 @@ My DSA learning journey and solutions in Java.
 
 ## Strings
 
-| Problem | Notes |
-|---|---|
-| Coming soon | — |
+| Question No. | Problem | Difficulty | Notes |
+|---:|---|---|---|
+| 3983 | Subsequence After One Replacement | 🟡 Medium | [3983.md](Strings/3983.md) |
