@@ -37,9 +37,11 @@ My DSA learning journey and solutions in Java.
 | 977 | Squares of a Sorted Array | 🟢 Easy | [977.md](Arrays/977.md) |
 | 1295 | Find Numbers with Even Number of Digits | 🟢 Easy | [1295.md](Arrays/1295.md) |
 | 1886 | Determine Whether Matrix Can Be Obtained By Rotation | 🟢 Easy | [1886.md](Arrays/1886.md) |
-
+| 2295 | Replace Elements in an Array | 🟡 Medium | [2295.md](Arrays/2295.md) |
+| 3732 | Maximum Product of Three Elements After One Replacement | 🟡 Medium | [3732.md](Arrays/3732.md) |
 ## Strings
 
-| Problem | Notes |
-|---|---|
-| Coming soon | — |
+| Question No. | Problem | Difficulty | Notes |
+|---:|---|---|---|
+| 1844 | Replace All Digits with Characters | 🟢 Easy | [1844.md](Strings/1844.md) |
+| 3983 | Subsequence After One Replacement | 🟡 Medium | [3983.md](Strings/3983.md) |
