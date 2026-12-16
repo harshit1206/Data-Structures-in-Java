@@ -33,11 +33,13 @@ public class Patterns {
     }
     static void pattern5(int num){
         for(int i = 0;i<2 * num - 1 ;i++){
-
+            for(int j =i;j<i;j++){
+                System.out.println("* ");
+            }
         }
     }
     public static void main(String[] args) {
 
-        pattern4(6);
+        pattern5(6);
     }
 }
