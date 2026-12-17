@@ -43,5 +43,6 @@ My DSA learning journey and solutions in Java.
 
 | Question No. | Problem | Difficulty | Notes |
 |---:|---|---|---|
+| 1614 | Maximum Nesting Depth of the Parentheses | 🟢 Easy | [1614.md](Strings/1614.md) |
 | 1844 | Replace All Digits with Characters | 🟢 Easy | [1844.md](Strings/1844.md) |
 | 3983 | Subsequence After One Replacement | 🟡 Medium | [3983.md](Strings/3983.md) |
