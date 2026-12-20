@@ -24,3 +24,7 @@ My journey of learning Java, Data Structures and Algorithms through concepts and
 ## 💻 LeetCode Questions
 
 [Click here to explore my LeetCode solutions](LeetCode%20Questions/Readme.md)
+
+## Pattern Readme 
+
+[Click here to go to Pattern Readme](Concepts/Patterns.md)
