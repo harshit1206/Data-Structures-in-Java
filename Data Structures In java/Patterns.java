@@ -63,6 +63,11 @@ public class Patterns {
             System.out.println();
         }
     }
+    static void pattern28(int n){
+        for(int i = 1;i<2*n;i++){
+
+        }
+    }
     public static void main(String[] args) {
 
         pattern7(4);
