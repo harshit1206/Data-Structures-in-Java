@@ -40,6 +40,8 @@ My DSA learning journey and solutions in Java.
 | 2295 | Replace Elements in an Array | 🟡 Medium | [2295.md](Arrays/2295.md) |
 | 3842 | Toggle Light Bulbs | 🟢 Easy | [3842.md](Arrays/3842.md) |
 | 3732 | Maximum Product of Three Elements After One Replacement | 🟡 Medium | [3732.md](Arrays/3732.md) |
+| 3964 | Minimum Lights to Illuminate a Road | 🟡 Medium | [3964.md](Arrays/3964.md) |
+
 ## Strings
 
 | Question No. | Problem | Difficulty | Notes |
