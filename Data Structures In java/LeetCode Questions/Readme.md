@@ -25,6 +25,7 @@ My DSA learning journey and solutions in Java.
 | 189 | Rotate Array | 🟡 Medium | [189.md](Arrays/189.md) |
 | 217 | Contains Duplicate | 🟢 Easy | [217.md](Arrays/217.md) |
 | 268 | Missing Number | 🟢 Easy | [268.md](Arrays/268.md) |
+| 278 | First Bad Version | 🟢 Easy | [278.md](Logics/278.md) |
 | 283 | Move Zeroes | 🟢 Easy | [283.md](Arrays/283.md) |
 | 287 | Find the Duplicate Number | 🟡 Medium | [287.md](Arrays/287.md) |
 | 349 | Intersection of Two Arrays | 🟢 Easy | [349.md](Arrays/349.md) |
