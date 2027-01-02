@@ -240,4 +240,94 @@ static void pattern7(int n) {
 4. `System.out.print()` stays on the same row.
 5. Changing loop conditions changes the pattern.
 
-**Progress: 7 patterns completed.**
+# Pattern 8:  Pyramid Print
+
+**Language:** Java  
+**Topic:** Nested Loops / Pattern Printing
+
+## Pattern
+
+```text
+   *
+  ***
+ *****
+*******
+```
+
+## Approach: Nested Loops
+
+1. Run the outer loop from `i = 1` to `n` to control the rows.
+2. Print spaces using the first inner loop:
+   - Spaces = `n - i`
+3. Print stars using the second inner loop:
+   - Stars = `2 * i - 1`
+4. Move to the next line after each row.
+
+## Code
+
+```java
+public class Main {
+    public static void main(String[] args) {
+        int n = 4;
+
+        for (int i = 1; i <= n; i++) {
+            for (int j = 1; j <= n - i; j++) {
+                System.out.print(" ");
+            }
+
+            for (int j = 1; j <= 2 * i - 1; j++) {
+                System.out.print("*");
+            }
+
+            System.out.println();
+        }
+    }
+}
+```
+
+## Complexity Analysis
+
+- **Time Complexity:** O(n²)
+- **Space Complexity:** O(1)
+
+## Remember
+
+- Outer loop controls the number of rows.
+- Spaces decrease by one in each row.
+- Stars increase by two in each row.
+- Total stars in row `i` = `2 * i - 1`.
+- A `for` loop checks its condition before executing its body.
+
+### Pattern 9 – Inverted Pyramid
+
+**Code**
+```java
+static void pattern8(int n) {
+    for(int i = 1; i <= n; i++) {
+        for(int j = 1; j < i; j++) {
+            System.out.print(" ");
+        }
+
+        for(int k = 0; k < 2 * (n-i) + 1; k++) {
+            System.out.print("*");
+        }
+
+        System.out.println();
+    }
+}
+```
+
+**Output (n = 4)**
+```text
+*******
+ *****
+  ***
+   *
+```
+
+**Logic:**
+- Uses one outer loop to control rows.
+- Spaces = `i - 1`.
+- Stars = `2 * (n - i) + 1`.
+- Spaces increase by 1 in each row.
+- Stars decrease by 2 in each row.
